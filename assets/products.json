@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "name": "Samsung Galaxy S25",
+    "description": "Lacivert Galaxy S25, canlı AMOLED ekranı ve çok yönlü kamera sistemiyle günlük kullanım için.",
+    "price": 64990,
+    "tagline": "Akıllı telefon · Lacivert",
+    "image": "assets/images/galaxy_s25.jpg",
+    "currency": "TRY",
+    "specs": {
+      "RAM": "12 GB",
+      "Ekran": "6,2 inç AMOLED",
+      "Depolama": "256 GB"
+    }
+  },
+  {
+    "id": 2,
+    "name": "ASUS Zenbook 14 OLED",
+    "description": "İnce ve hafif Zenbook 14 OLED, canlı ekranı ve taşınabilir tasarımıyla çalışırken yanında.",
+    "price": 57990,
+    "tagline": "Dizüstü bilgisayar · Mavi",
+    "image": "assets/images/asus_zenbook14.jpg",
+    "currency": "TRY",
+    "specs": {
+      "Bellek": "16 GB",
+      "Ekran": "14 inç OLED",
+      "Depolama": "1 TB SSD"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM5",
+    "description": "Yumuşak kulak yastıkları ve gürültü engelleme özelliğiyle uzun dinleme seansları için.",
+    "price": 14990,
+    "tagline": "Kablosuz kulaklık · Siyah",
+    "image": "assets/images/sony_wh1000xm5.png",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "Bluetooth",
+      "Tür": "Kulak üstü",
+      "Pil": "30 saate kadar"
+    }
+  },
+  {
+    "id": 4,
+    "name": "JBL Charge 6",
+    "description": "Taşınabilir JBL hoparlör güçlü ses, dayanıklı gövde ve uzun dinleme süresi sunar.",
+    "price": 8990,
+    "tagline": "Bluetooth hoparlör · Siyah",
+    "image": "assets/images/jbl_charge6.png",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "Bluetooth",
+      "Özellik": "Suya dayanıklı",
+      "Pil": "28 saate kadar"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Garmin Forerunner 265",
+    "description": "Koşu ve günlük hareket takibini renkli AMOLED ekran ve dahili GPS ile bir araya getirir.",
+    "price": 18990,
+    "tagline": "GPS spor saati · Siyah",
+    "image": "assets/images/garmin_forerunner265.jpg",
+    "currency": "TRY",
+    "specs": {
+      "GPS": "Dahili",
+      "Ekran": "AMOLED",
+      "Pil": "13 güne kadar"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Logitech MX Master 3S",
+    "description": "Ergonomik gövde, hassas kaydırma tekerleği ve sessiz tıklama ile üretken çalışma için.",
+    "price": 4990,
+    "tagline": "Kablosuz mouse · Grafit",
+    "image": "assets/images/logitech_mxmaster3s.png",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "Bluetooth",
+      "DPI": "8000",
+      "Cihaz": "Çoklu cihaz"
+    }
+  },
+  {
+    "name": "Nintendo Switch OLED",
+    "tagline": "Taşınabilir oyun konsolu",
+    "id": 7,
+    "image": "assets/images/nintendo_switch_oled.png",
+    "description": "OLED ekranlı Switch ile elde, masa üstünde veya televizyonda oyun oynayın.",
+    "currency": "TRY",
+    "specs": {
+      "Depolama": "64 GB",
+      "Mod": "Elde, masa, TV",
+      "Ekran": "7 inç OLED"
+    },
+    "price": 16990
+  },
+  {
+    "name": "Canon EOS R50",
+    "tagline": "Aynasız fotoğraf makinesi",
+    "id": 8,
+    "image": "assets/images/canon_eos_r50.jpeg",
+    "description": "RF-S 18-45 mm kit lensli EOS R50 ile fotoğraf ve 4K video çekin.",
+    "currency": "TRY",
+    "specs": {
+      "Lens": "18-45 mm",
+      "Video": "4K",
+      "Sensör": "24,2 MP APS-C"
+    },
+    "price": 37990
+  },
+  {
+    "name": "Meta Quest 3S",
+    "tagline": "Karma gerçeklik başlığı",
+    "id": 9,
+    "image": "assets/images/meta_quest_3s.jpg",
+    "description": "Quest 3S başlık ve kumandalarıyla VR oyunlarına ve uygulamalarına dalın.",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "Kablosuz",
+      "Depolama": "256 GB",
+      "Kumanda": "2 adet"
+    },
+    "price": 13990
+  },
+  {
+    "name": "Anker 737 Power Bank",
+    "tagline": "Taşınabilir şarj · 24.000 mAh",
+    "id": 10,
+    "image": "assets/images/anker_737.jpg",
+    "description": "Ekranlı Anker 737 taşınabilir şarj cihazı 140 W güce kadar çıkış sağlar.",
+    "currency": "TRY",
+    "specs": {
+      "Güç": "140 W",
+      "Kapasite": "24.000 mAh",
+      "Çıkış": "USB-C / USB-A"
+    },
+    "price": 5990
+  },
+  {
+    "name": "Xiaomi Robot Vacuum S10",
+    "tagline": "Robot süpürge · Beyaz",
+    "id": 11,
+    "image": "assets/images/xiaomi_robot_s10.jpg",
+    "description": "Lazer haritalama ve süpürme-paspaslama işlevleriyle ev temizliğini otomatikleştirir.",
+    "currency": "TRY",
+    "specs": {
+      "Emiş": "4000 Pa",
+      "Pil": "3200 mAh",
+      "Navigasyon": "LDS lazer"
+    },
+    "price": 12990
+  },
+  {
+    "name": "Samsung T7 Shield SSD",
+    "tagline": "Taşınabilir SSD · Mavi",
+    "id": 12,
+    "image": "assets/images/samsung_t7_shield.jpg",
+    "description": "Dayanıklı gövdesiyle taşınabilir yüksek hızlı harici depolama.",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "USB-C",
+      "Kapasite": "1 TB",
+      "Koruma": "IP65"
+    },
+    "price": 4990
+  },
+  {
+    "name": "Bose QuietComfort Ultra",
+    "tagline": "Kablosuz kulaklık · Siyah",
+    "id": 13,
+    "image": "assets/images/bose_qc_ultra.jpg",
+    "description": "Gürültü engelleme ve uzamsal ses özellikli kulak üstü kulaklık.",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "Bluetooth",
+      "Pil": "24 saate kadar",
+      "Tür": "Kulak üstü"
+    },
+    "price": 21990
+  },
+  {
+    "name": "GoPro HERO12 Black",
+    "tagline": "Aksiyon kamerası",
+    "id": 14,
+    "image": "assets/images/gopro_hero12.webp",
+    "description": "Sağlam ve su geçirmez gövdede 5.3K video çekebilen aksiyon kamerası.",
+    "currency": "TRY",
+    "specs": {
+      "Su": "10 m",
+      "Video": "5.3K 60 fps",
+      "Fotoğraf": "27 MP"
+    },
+    "price": 17990
+  },
+  {
+    "name": "DJI Mini 4K",
+    "tagline": "Kameralı mini drone",
+    "id": 15,
+    "image": "assets/images/dji_mini4k.jpg",
+    "description": "Üç eksenli sabitleme ve 4K video özellikli katlanabilir mini drone.",
+    "currency": "TRY",
+    "specs": {
+      "Uçuş": "31 dk",
+      "Video": "4K",
+      "Gimbal": "3 eksen"
+    },
+    "price": 14990
+  },
+  {
+    "name": "Kindle Paperwhite 12",
+    "tagline": "E-kitap okuyucu",
+    "id": 16,
+    "image": "assets/images/kindle_paperwhite.webp",
+    "description": "Yansıma yapmayan e-mürekkep ekranı ve sıcak ışık ayarıyla rahatça okuyun.",
+    "currency": "TRY",
+    "specs": {
+      "Depolama": "16 GB",
+      "Çözünürlük": "300 ppi",
+      "Ekran": "7 inç"
+    },
+    "price": 8990
+  },
+  {
+    "name": "Philips Hue Go",
+    "tagline": "Taşınabilir akıllı lamba",
+    "id": 17,
+    "image": "assets/images/philips_hue_go.jpg",
+    "description": "Taşınabilir akıllı ışıkla odanıza renkli veya sıcak aydınlatma ekleyin.",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "Bluetooth",
+      "Güç": "6 W",
+      "Renk": "16 milyon"
+    },
+    "price": 3990
+  },
+  {
+    "name": "Razer BlackWidow V4",
+    "tagline": "Mekanik oyun klavyesi",
+    "id": 18,
+    "image": "assets/images/razer_blackwidow_v4.png",
+    "description": "RGB ışıklandırmalı mekanik anahtarlar, medya kontrolleri ve bilek desteği.",
+    "currency": "TRY",
+    "specs": {
+      "Bağlantı": "USB-C",
+      "Aydınlatma": "RGB",
+      "Düzen": "Tam boy"
+    },
+    "price": 8990
+  }
+]
