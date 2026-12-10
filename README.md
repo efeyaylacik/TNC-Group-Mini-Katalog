@@ -1,6 +1,6 @@
-# 2TNC Group — Mini Katalog
+# TNC Group — Mini Katalog
 
-2TNC Group proje çalışması olarak Flutter 3.50.2 ve Dart 3.14.2 ile hazırlanmış eğitim amaçlı teknoloji kataloğu. Uygulamada 18 ürün, ürün arama, ürün detayları ve oturum boyunca bellekte tutulan örnek sepet bulunur. Fiyatlar Türk lirası cinsinden demo değerleridir. Satın alma düğmesi ödeme almaz, sipariş akışını simüle eder.
+TNC Group proje çalışması olarak Flutter 3.50.2 ve Dart 3.14.2 ile hazırlanmış eğitim amaçlı teknoloji kataloğu. Uygulamada 18 ürün, ürün arama, ürün detayları ve oturum boyunca bellekte tutulan örnek sepet bulunur. Fiyatlar Türk lirası cinsinden demo değerleridir. Satın alma düğmesi ödeme almaz, sipariş akışını simüle eder.
 
 ## Özellikler
 
