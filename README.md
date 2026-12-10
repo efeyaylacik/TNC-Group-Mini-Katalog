@@ -30,6 +30,8 @@ flutter build apk --debug
 
 APK `build/app/outputs/flutter-apk/app-debug.apk` konumuna yazılır.
 
+Hazır Android deneme APK'sı için [GitHub Releases v1.0.0](https://github.com/efeyaylacik/TNC-Group-Mini-Katalog/releases/tag/v1.0.0) sayfasından `app-debug.apk` dosyasını indirebilirsiniz.
+
 ## Ekran görüntüleri
 
 - Ana sayfa: `screenshots/son-test-ana-sayfa.png`
